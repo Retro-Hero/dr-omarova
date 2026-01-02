@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Доктор Омарова Н.А. | Пародонтология и хирургическая стоматология в Махачкале</title>
+    <meta name="description" content="Врач-пародонтолог и хирург-стоматолог Омарова Н.А. Лечение заболеваний десен, пародонтит, гингивит, хирургические операции в Махачкале. Современные методы лечения пародонта.">
+    <meta name="keywords" content="пародонтолог, хируг-стоматолог, лечение десен, Махачкала, пародонтит, гингивит, имплантация, пластика десны, хирургическая стоматология">
+    <meta name="author" content="Доктор Омарова Н.А.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Доктор Омарова Н.А. | Пародонтология и хирургическая стоматология">
+    <meta property="og:description" content="Врач-пародонтолог и хируг-стоматолог. Лечение заболеваний десен в Махачкале.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Анимированные частицы стерильной чистоты -->
+    <canvas id="particlesCanvas" class="particles-canvas"></canvas>
+    
+    <!-- Фон с лепестками сакуры -->
+    <div class="petals-container" id="petalsContainer"></div>
+
+    <!-- Плавающая кнопка-мигалка -->
+    <div class="floating-emergency">
+        <button class="emergency-btn" id="sirenBtn" aria-label="Экстренная связь">
+            <div class="siren-lights">
+                <div class="light red"></div>
+                <div class="light blue"></div>
+            </div>
+            <span class="btn-text">СРОЧНАЯ ПОМОЩЬ</span>
+            <span class="phone-number" id="phoneNumber">+7 (989) 651-89-44</span>
+        </button>
+        <p class="emergency-hint">При острой боли, травме, отеке</p>
+    </div>
+
+    <!-- Основное содержимое -->
+    <div class="container">
+        <!-- Шапка с именем и навигацией -->
+        <header class="site-header">
+            <div class="doctor-logo">
+                <h1 class="doctor-name">
+                    <span class="glow-effect">Доктор Омарова Н.А</span>
+                </h1>
+                <p class="doctor-subtitle glow-subtitle">Врач-пародонтолог / Хирург-стоматолог</p>
+            </div>
+            <nav class="main-nav">
+                <a href="#about" class="nav-link glow-text">Обо мне</a>
+                <a href="#services" class="nav-link glow-text">Услуги</a>
+                <a href="#contacts" class="nav-link glow-text">Контакты</a>
+            </nav>
+        </header>
+
+        <!-- Главный баннер -->
+        <section class="hero-section">
+            <h2 class="hero-title glow-effect">Десна - фундамент здоровья зубов</h2>
+            <p class="hero-subtitle">Современная пародонтология и хирургическая стоматология для здоровья и эстетики. Комплексное лечение, хиругия и надежная профилактика заболеваний пародонта.</p>
+        </section>
+
+        <!-- Контейнер для секций-вкладок -->
+        <div class="sections-container">
+            <!-- Раздел "Обо мне" -->
+            <section id="about" class="page-section about-section tab-section" data-tab="about">
+                <div class="section-wrapper tab-wrapper">
+                    <div class="section-header tab-header">
+                        <span class="section-emoji">🩺</span>
+                        <h3 class="section-title glow-effect">Обо мне</h3>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Раздел "Услуги" -->
+            <section id="services" class="page-section services-section tab-section" data-tab="services">
+                <div class="section-wrapper tab-wrapper">
+                    <div class="section-header tab-header">
+                        <span class="section-emoji">📘</span>
+                        <h3 class="section-title glow-effect">Услуги</h3>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Раздел "Контакты" -->
+            <section id="contacts" class="page-section contacts-section tab-section" data-tab="contacts">
+                <div class="section-wrapper tab-wrapper">
+                    <div class="section-header tab-header">
+                        <span class="section-emoji">📍</span>
+                        <h3 class="section-title glow-effect">Контакты и запись</h3>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Область отображения контента -->
+        <div class="content-display-area" id="contentDisplay">
+            <!-- Контент будет загружаться сюда динамически -->
+        </div>
+    </div> <!-- Закрываем .container -->
+
+    <!-- Подвал ВНЕ контейнера -->
+    <footer class="site-footer">
+        <p class="glow-text">🌸Доктор Омарова Н.А🌸</p>
+        <p class="glow-text">©2026</p>
+        <p>Сайт создан для информирования пациентов. Не является публичной офертой.</p>
+        <p>Сайт разработан <a href="https://retro-hero.github.io/" target="_blank" rel="noopener" class="footer-link">Retro Hero Studio ^^</a></p>
+    </footer>
+
+    <!-- Скрытые контент-блоки для каждой секции -->
+    <template id="about-content">
+        <div class="about-content-wrapper">
+            <div class="about-content">
+                <div class="about-photo">
+                    <img src="assets/doctor-photo.JPG" alt="Доктор Омарова Н.А." class="doctor-photo" onerror="this.style.display='none'" loading="lazy">
+                    <div class="photo-frame"></div>
+                    <div class="photo-glow"></div>
+                    <div class="photo-blue-frame"></div>
+                </div>
+                <div class="about-text-block">
+                    <p>Добро пожаловать на мой сайт. Меня зовут <strong class="about-highlight glow-highlight">Омарова Нияра Арслановна</strong>. Я — врач-пародонтолог и хируг-стоматолог, и уже более десяти лет занимаюсь лечением заболеваний парадонта и хирургическими вмешательствами.</p>
+                    <blockquote class="about-quote">
+                        <span class="glow-quote">"Сохранить свои естественные зубы на всю жизнь — реально. Моя задача — быть вашим проводником и помощником на этом пути, используя научный подход, индивидуальную заботу и современные протоколы."</span>
+                    </blockquote>
+                    <p>Моя практика основана на принципах доказательной медицины. Я постоянно совершенствую свои навыки, посещая профильные семинары и конференции, чтобы предлагать вам только проверенные и эффективные методики.</p>
+                    <p>В работе я сочетаю надежные и современные протоколы с современными технологиями. Для меня важен не только результат, но и комфорт пациента на всех этапах лечения.</p>
+                    <p><strong class="about-highlight glow-highlight">Основные направления:</strong> комплексное лечение пародонтита и гингивита, хирургические вмешательства в пародонтологии, эстетическая коррекция десневого контура и разработка индивидуальных программ профилактики.</p>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <template id="services-content">
+        <div class="services-table-wrapper">
+            <table class="services-table">
+                <tbody>
+                    <tr>
+                        <td><span class="service-emoji glow-emoji">🦷</span></td>
+                        <td class="service-category glow-category">Основное направление:</td>
+                        <td>
+                            <ul class="service-list">
+                                <li class="glow-item">Лечение гингвита и пародонтита</li>
+                                <li class="glow-item">Лечение заболеваний парадонта без инъекций</li>
+                                <li class="glow-item">Пластика уздечки губы и языка</li>
+                                <li class="glow-item">Костная пластика</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><span class="service-emoji glow-emoji">⚕️</span></td>
+                        <td class="service-category glow-category">Хирургическая пародонтология:</td>
+                        <td>
+                            <ul class="service-list">
+                                <li class="glow-item">Мукогингивальная хиругия</li>
+                                <li class="glow-item">Вестибулопластика</li>
+                                <li class="glow-item">Гингивопластика</li>
+                                <li class="glow-item">Имплантация</li>
+                                <li class="glow-item">Закрытый и открытый кюретаж</li>
+                                <li class="glow-item">Лоскутные операции и пластика десны</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><span class="service-emoji glow-emoji">💪</span></td>
+                        <td class="service-category glow-category">Восстановление и укрепление:</td>
+                        <td>
+                            <ul class="service-list">
+                                <li class="glow-item">Шинирование подвижных зубов</li>
+                                <li class="glow-item">Избирательное пришлифовывание зубов</li>
+                                <li class="glow-item">Пластика рецессий (закрытие «опустившейся» десны)</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </template>
+
+    <template id="contacts-content">
+        <div class="contacts-grid">
+            <div class="contact-card glow-card">
+                <span class="contact-icon glow-icon">🕕</span>
+                <h4 class="glow-subtitle">График работы:</h4>
+                <p><strong class="glow-text">Пн–Сб:</strong> с 9:00 до 18:00</p>
+                <p><strong class="glow-text">Воскресенье:</strong> Выходной</p>
+                <p><em class="glow-text">Внимание! Прием строго по предварительной записи</em></p>
+            </div>
+            <div class="contact-card glow-card">
+                <span class="contact-icon glow-icon">📞</span>
+                <h4 class="glow-subtitle">Телефон для записи:</h4>
+                <p class="glow-number">+7 989 651 89-44</p>
+                <p>Вы также можете использовать кнопку экстренной связи в правом верхнем углу сайта.</p>
+            </div>
+        </div>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
